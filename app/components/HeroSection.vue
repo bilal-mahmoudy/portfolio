@@ -34,17 +34,8 @@ async function toggleMusic() {
       <div class="nav-columns">
         <div class="nav-column">
           <a href="#">HOME</a>
-          <a href="#about">ABOUT</a>
-          <a href="#services">SERVICES</a>
-          <a href="#work">WORK</a>
-          <a href="#blog">BLOG</a>
-          <a href="#contact">CONTACT US</a>
-        </div>
-
-        <div class="nav-column">
-          <a href="#" target="_blank" rel="noreferrer">TIKTOK</a>
-          <a href="#" target="_blank" rel="noreferrer">INSTAGRAM</a>
-          <a href="#" target="_blank" rel="noreferrer">BEHANCE</a>
+          <a href="#work">PROJECTS</a>
+          <a href="#formation">FORMATION</a>
         </div>
       </div>
     </nav>
@@ -83,18 +74,18 @@ async function toggleMusic() {
       <span>FULL-STACK DEVELOPER</span>
     </div>
 
-    <!-- Contact Card -->
-    <a href="#contact" class="connect-card">
-      <span class="connect-indicator"></span>
-
-      <span class="connect-copy">
-        <small>AVAILABLE FOR WORK</small>
-        <strong>Let's Connect ↗</strong>
-      </span>
-    </a>
+    <div class="hero-actions">
+      <a href="#work" class="hero-action">View projects <span aria-hidden="true">↓</span></a>
+      <a href="/Bilal_Mahmoudy_CV.docx" download="Bilal_Mahmoudy_CV.docx" class="hero-action cv-action">
+        Download CV <span aria-hidden="true">↓</span>
+      </a>
+    </div>
 
     <!-- Bottom Bar -->
     <footer class="hero-bottom">
+      <a href="#work" class="scroll-cue">
+        Scroll down <span aria-hidden="true"><i>↓</i></span>
+      </a>
 
       <!-- Music Player -->
       <div class="music-player">
@@ -154,6 +145,45 @@ async function toggleMusic() {
 </template>
 
 <style>
+.scroll-cue {
+  position: fixed;
+  right: 3%;
+  bottom: 20px;
+  z-index: 12;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.scroll-cue span {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff;
+  color: #c9001b;
+  font-size: 22px;
+}
+
+.scroll-cue i {
+  font-style: normal;
+  animation: scroll-cue-bounce 1.6s ease-in-out infinite;
+}
+
+@keyframes scroll-cue-bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-cue i { animation: none; }
+}
 /* ========================================
    BASE
 ======================================== */
@@ -456,63 +486,38 @@ async function toggleMusic() {
    CONTACT CARD
 ======================================== */
 
-.connect-card {
+.hero-actions {
   position: absolute;
-
   right: 3%;
   bottom: 15%;
-
   z-index: 8;
-
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.hero-action {
+  display: inline-flex;
   align-items: center;
-  gap: 12px;
-
-  padding: 10px 13px;
-
-  border: 1px solid rgba(255, 255, 255, 0.35);
-
+  gap: 10px;
+  padding: 11px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
   color: #fff;
-  background: rgba(0, 0, 0, 0.55);
-
-  backdrop-filter: blur(8px);
-
+  background: rgba(0, 0, 0, 0.65);
+  font-size: 13px;
   text-decoration: none;
-
   transition: background 0.2s ease;
 }
 
-.connect-card:hover {
-  background: rgba(70, 0, 0, 0.75);
+.hero-action:hover,
+.cv-action {
+  background: #a80013;
 }
 
-.connect-indicator {
-  width: 8px;
-  height: 8px;
-
-  flex: 0 0 8px;
-
-  border-radius: 50%;
-
-  background: #ff1616;
-
-  box-shadow: 0 0 12px rgba(255, 0, 0, 0.65);
-}
-
-.connect-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.connect-copy small {
-  font-size: 10px;
-  font-weight: 600;
-}
-
-.connect-copy strong {
-  font-size: 14px;
-  font-weight: 500;
+.cv-action:hover {
+  background: #d60019;
 }
 
 /* ========================================
@@ -825,18 +830,14 @@ async function toggleMusic() {
     gap: 4px;
   }
 
-  .connect-card {
+  .hero-actions {
     right: 5%;
     bottom: 12%;
-
-    padding: 7px 9px;
+    max-width: 90%;
   }
 
-  .connect-copy small {
-    font-size: 8px;
-  }
-
-  .connect-copy strong {
+  .hero-action {
+    padding: 8px 11px;
     font-size: 11px;
   }
 

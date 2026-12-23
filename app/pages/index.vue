@@ -1,11 +1,14 @@
 <script setup lang="ts">
 import { onMounted, ref } from "vue";
 import HeroSection from "../components/HeroSection.vue";
-import AboutSection from "../components/AboutSection.vue";
+import FormationSection from "../components/FormationSection.vue";
 import SiteFooter from "../components/SiteFooter.vue";
 import SkillTrack from "../components/SkillTrack.vue";
 import { projects } from "../data/projects";
 import Test from "~/components/Test.vue";
+import { usePageSmoothScroll } from "../composables/usePageSmoothScroll";
+
+usePageSmoothScroll();
 
 const isLoading = ref(true);
 const loaderPixels = Array.from({ length: 24 * 14 }, (_, index) => index);
@@ -79,9 +82,9 @@ onMounted(async () => {
       <HeroSection />
     </section>
     <Test :projects="projects" />
+    <FormationSection />
     <SkillTrack />
     
-    <AboutSection />
     <SiteFooter />
 
   </main>

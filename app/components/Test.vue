@@ -1030,7 +1030,7 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <section class="projects-section">
+  <section id="work" class="projects-section">
 
     <div class="glow" aria-hidden="true"></div>
 
