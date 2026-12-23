@@ -299,7 +299,7 @@ const active = computed(() => corners[activeIndex.value])
 </script>
 
 <template>
-  <section ref="section" class="skills-road" :style="{ height: (corners.length + 2) * 55 + 'vh', '--tilt': `${TILT}deg` }">
+  <section id="skills" ref="section" class="skills-road" :style="{ height: (corners.length + 2) * 55 + 'vh', '--tilt': `${TILT}deg` }">
     <div class="stage">
       <header class="head">
         <span class="eyebrow">MY SKILLS</span>

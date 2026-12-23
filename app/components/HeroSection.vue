@@ -36,6 +36,7 @@ async function toggleMusic() {
           <a href="#">HOME</a>
           <a href="#work">PROJECTS</a>
           <a href="#formation">EDUCATION</a>
+          <a href="#skills">SKILLS</a>
         </div>
       </div>
     </nav>
