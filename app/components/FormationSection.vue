@@ -2,7 +2,7 @@
   <section id="formation" class="formation-section" aria-labelledby="formation-title">
     <div class="formation-heading">
       <p class="eyebrow">EDUCATION</p>
-      <h2 id="formation-title">Formation<span>.</span></h2>
+      <h2 id="formation-title">Education<span>.</span></h2>
     </div>
 
     <ol class="formation-list">
@@ -10,7 +10,7 @@
         <span class="formation-number">01</span>
         <div>
           <p class="formation-school">ISTA</p>
-          <h3>Développement Web Full Stack</h3>
+          <h3>Full-Stack Web Development</h3>
         </div>
         <span class="formation-status">First program</span>
       </li>
@@ -18,7 +18,7 @@
         <span class="formation-number">02</span>
         <div>
           <p class="formation-school">Suptech </p>
-          <h3>Génie Digital et IA</h3>
+          <h3>Digital Engineering and AI</h3>
         </div>
         <span class="formation-status">Currently studying</span>
       </li>
